@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 HELP.md
 .gradle
 build/
@@ -35,3 +36,10 @@ out/
 
 ### VS Code ###
 .vscode/
+=======
+*.dmb
+*.rsc
+*.int
+*.lk
+*.zip
+>>>>>>> 609c5d5fce3898fc00af2977c31bc3457fe5efc6
